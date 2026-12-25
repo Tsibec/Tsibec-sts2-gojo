@@ -1,6 +1,6 @@
 # 五条悟替换鸡煲 | Satoru Gojo — The Strongest | 全卡牌特效
 
-## [⬇ 下载 GojoSkin.zip](https://github.com/czynk5tcn2-afk/Tsibec-sts2-gojo/releases/latest/download/GojoSkin.zip)
+## [⬇ 下载 GojoSkin.zip](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/latest/download/GojoSkin.zip)
 
 ![终局斩杀](finisher.webp)
 
