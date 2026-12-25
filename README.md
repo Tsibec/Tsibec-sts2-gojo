@@ -22,7 +22,7 @@ English version below ↓
 
 五张卡牌满足特定条件后可以打出黑闪，连续黑闪还能进入 Zone。
 
-精心制作的终局斩杀动画，附带六眼特写和专属语音。
+精心制作的终局斩杀动画，附带六眼特写和专属语音。终局斩杀目前还是半成品。
 
 冰球替换为苍，电球替换为赫，黑球替换为茈，离子球替换为反转术式，玻璃球替换为缩微结界。
 
@@ -63,7 +63,7 @@ Every single Defect card has its own unique visual effects, from selecting and p
 
 Five cards can trigger Black Flash under certain conditions. Land consecutive Black Flashes and you can even enter the Zone.
 
-A lovingly crafted finishing animation, complete with a Six Eyes close-up and exclusive voice lines.
+A lovingly crafted finishing animation, complete with a Six Eyes close-up and exclusive voice lines. The finishing animation is still a work in progress.
 
 Frost Orbs → Blue\
 Lightning Orbs → Red\
