@@ -11,8 +11,8 @@
 | ![选人](select.webp) | ![茈](hollow-purple.webp) | ![黑闪](black-flash.webp) |
 | --- | --- | --- |
 
-目前仅支持 Beta 版。\
-Currently supports the beta branch only.
+适配正式版和 Beta 版。\
+Supports both the main and beta branches.
 
 English version below ↓
 
