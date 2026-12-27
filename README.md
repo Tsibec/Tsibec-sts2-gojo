@@ -1,69 +1,92 @@
 # 五条悟替换鸡煲 | Satoru Gojo — The Strongest | 全卡牌特效
 
+皮肤 1.0.2 支持正式版 v0.111.1 和测试版 v0.115.0，两版用同一个包。\
+The same Gojo 1.0.2 download works on the main branch (v0.111.1) and the beta (v0.115.0).
+
 ## [▶ Steam 创意工坊订阅 / Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862780599)
+
+**如果从工坊下到的还是 1.0.0，那版只支持测试版。** 玩正式版可以等工坊更新，也可以手动装 1.0.2。\
+**If the Workshop still gives you 1.0.0, that version only works on the beta.** On the main branch, you can wait for the Workshop update or install 1.0.2 manually.
 
 订阅和下载压缩包二选一，别都装。 Use one or the other, not both.
 
 ## [⬇ 下载 GojoSkin.zip](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/latest/download/GojoSkin.zip)
+
+手动安装前，先到[下载页](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/latest)看一眼版本号。已经订阅的，确认是 1.0.2 再取消订阅。\
+Before installing manually, [check the download version](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/latest). If you’re subscribed, make sure it says 1.0.2 before you unsubscribe.
+
+同时装了「皮肤切换器」（Skin Changer）的话，默认可能会看到原版机器人。在切换器里把故障机器人的皮肤选为五条悟（GojoSkin），也可以停用切换器。\
+If you also have Skin Changer installed, you may see the original Defect by default. In Skin Changer, select GojoSkin for the Defect, or disable Skin Changer.
 
 ![终局斩杀](finisher.webp)
 
 | ![选人](select.webp) | ![茈](hollow-purple.webp) | ![黑闪](black-flash.webp) |
 | --- | --- | --- |
 
-适配正式版和 Beta 版。\
-Supports both the main and beta branches.
-
 English version below ↓
 
+这是我做的第一个 Mod (=¯ω¯=)\
 《杀戮尖塔2》故障机器人替换为五条悟。
 
-每张机器人卡牌都有专属特效，从选牌、拿起到打出，越稀有制作越精良（大概），并简单适配无色卡、事件卡和其他角色卡牌。
+每张机器人卡牌都有专属特效，从选牌、拿起到打出，越稀有制作越精良（大概）。无色卡、事件卡和其他角色的牌也做了简单适配。
 
-五张卡牌满足特定条件后可以打出黑闪，连续黑闪还能进入 Zone。
+《打击》《爪击》《集中打击》《趁势打击》《火箭飞拳》满足条件后都能打出黑闪。看到手牌边缘亮起黑红色就可以出手了，连续黑闪还能进入 Zone。
 
-精心制作的终局斩杀动画，附带六眼特写和专属语音。终局斩杀目前还是半成品。
+终局斩杀《差一点》，有六眼特写、专属语音和配乐。点一下快进，最后的海报再点一下收起。
+
+打精英和首领时，音乐会跟着血量和战况换。如果突然响起《关羽之歌》，建议看一眼自己的格挡。它已经算出你这回合要死了。
+
+联机时房主可以开启「音响争夺」。\
+内置《AIZO》（以及司凤版）、《雨爱》（以及司凤版）、《关羽之歌》（以及哈基米版），也可自定义歌曲，想从第几秒开始听都行。
+
+两个以上的五条悟一起抢，谁这回合打的伤害高，音响就飘到谁头上，大家跟着听他的歌。当然，快死的人有优先点歌权。想自己听歌，在「音乐」里关掉「参与音响争夺」就行。
 
 冰球替换为苍，电球替换为赫，黑球替换为茈，离子球替换为反转术式，玻璃球替换为缩微结界。
 
-两张自制卡，开局自带，可关闭。不开自制卡的话，其他人没有mod也能联机。
+两张自制卡，开局自带，可关闭。
 
-《茈》：将场上的苍和赫两两融合，有几对就发射几发茈\
-《领域展开》：展开无量空处，眩晕全体敌人（以及你的队友嘻嘻）
+《茈》将场上的苍和赫两两融合，有几对就发射几发茈。\
+《领域展开》展开无量空处，眩晕全体敌人（以及你的队友嘻嘻）。
 
 各种彩蛋气泡，会根据战况吐槽，甚至和怪物对嘴，可调节话痨程度。
 
-更换先古之民对话、随机事件文案以及时间线历史节点。
+更换先古之民对话、随机事件文案以及时间线历史节点。选人、商店、遗物、洗牌、升级、删牌、开宝箱、胜利结算等也都做了适配，甚至可以选择让五条悟逛商店的时候戴墨镜。
 
-选人、商店、遗物、洗牌、升级、删牌、开宝箱、胜利结算等也都做了适配，甚至可以选择让五条悟逛商店的时候戴墨镜。
+觉得常用牌太闪的话可以调低「常用牌特效」，大招照旧。黑闪和斩杀的触发条件也可以自己调。
 
-内置大量自定义设置，黑闪和斩杀的触发条件也可以自行调整。
+联机由房主决定是否开启自制卡、是否让队友看到斩杀动画。全员安装同版本 Mod 才会发放自制卡。不开自制卡的话，其他人没装也能一起玩。
 
-联机由房主决定是否开启自制卡，全员安装同版本 mod 才会发放自制卡（不过现在就一个版本哈哈，现在的骨骼动画有点搞笑，如果有下个版本会优化）
+已适配《尖塔：琐事》《皮肤切换器》。
 
 ---
 
-共计消耗大约 80 亿 token。\
-GPT 负责生图、排查漏洞与执行，42 亿。\
-Claude 负责特效与美术，35.5 亿。\
-Gemini 负责创意、文案以及优化，2.5 亿。\
+共计消耗大约 110 亿 Token（按开发期间总用量估算）。\
+GPT 负责生图、排查漏洞与执行，65 亿。\
+Claude 负责特效与美术，42 亿。\
+Gemini 负责创意、文案以及优化，3 亿。\
 Tsibec 负责抽鞭子，消耗 n 碗大米饭。
 
-（一开始是 GPT 负责特效和美术的，但 Opus 5.6 带来的双倍额度和高级审美让我选择将 6.3 Astra 做的全返工重制，所以 GPT 的 token 一大部分是白花了😭）
-
-想着接下来给骨妹做个高皓光，然后随缘，储君宿傩、战士鸽卡卡罗特，也可能做一些其他游戏的 mod……
+下一个做骨妹高皓光（日月同错），然后战士卡卡罗特（龙珠），储君宿傩（咒术回战），当然，也可能做一半我跑去做其他游戏的了(ಡωಡ)
 
 ---
 
 Disclaimer: Everything below was translated by GPT 😁
 
+This is the very first mod I've ever made (=¯ω¯=)\
 Replaces the Defect in Slay the Spire 2 with Satoru Gojo.
 
-Every single Defect card has its own unique visual effects, from selecting and picking it up to actually playing it. The rarer the card, the fancier the effects (probably). Colorless cards, event cards, and other characters’ cards also get a little love.
+Every single Defect card has its own unique visual effects, from selecting and picking it up to actually playing it. The rarer the card, the fancier the effects (probably). Colorless cards, event cards, and other characters' cards also get a little love.
 
-Five cards can trigger Black Flash under certain conditions. Land consecutive Black Flashes and you can even enter the Zone.
+Strike, Claw, Focused Strike, Momentum Strike, and Rocket Punch can all trigger Black Flash under certain conditions. When the edges of a card in your hand start glowing black and red, you're good to go. Chain Black Flashes together and you can even enter the Zone.
 
-A lovingly crafted finishing animation, complete with a Six Eyes close-up and exclusive voice lines. The finishing animation is still a work in progress.
+The finisher, “So Close” (差一点), features a Six Eyes close-up, exclusive voice lines, and its own soundtrack. Click once to skip ahead, then click the final poster to dismiss it.
+
+During elite and boss fights, the music changes dynamically based on your HP and how the battle is going. If you suddenly hear the Song of Guan Yu (关羽之歌), you might want to check your Block. The mod has already done the math, and you're about to die this turn.
+
+In co-op, the host can enable DJ battles.\
+Includes AIZO (plus the Si Feng version), Rainie Love (plus the Si Feng version), and Song of Guan Yu (plus the Hakimi version). You can also add your own music and choose exactly where each song starts.
+
+When two or more Gojos compete, whoever deals the most damage this turn gets the speaker floating above their head, and everyone listens to their music. Naturally, anyone about to die gets first dibs on the playlist. If you'd rather listen to your own music, just turn off “Join the DJ battle” under Music.
 
 Frost Orbs → Blue\
 Lightning Orbs → Red\
@@ -71,34 +94,31 @@ Dark Orbs → Hollow Purple\
 Plasma Orbs → Reverse Cursed Technique\
 Glass Orbs → Miniature Barrier
 
-Two custom cards are added to your starting deck and can be toggled off. With custom cards disabled, you can play multiplayer even if nobody else has the mod installed.
+Two custom cards are added to your starting deck and can be toggled off.
 
-Hollow Purple — Fuses your Blues and Reds in pairs. As many pairs as you have, that’s how many Hollow Purples you get.
-
-Domain Expansion — Expands Unlimited Void, stunning all enemies (and your teammates, hehe).
+Hollow Purple — Fuses your Blues and Reds in pairs. As many pairs as you have, that's how many Hollow Purples you get.\
+Domain Expansion — Unleashes Unlimited Void, stunning all enemies (and your teammates, hehe).
 
 Tons of little Easter eggs in the form of speech bubbles. Gojo will comment on how the battle is going and even get into arguments with monsters. You can adjust how much of a chatterbox he is.
 
-Rewritten Ancient dialogue, random event text, and Timeline entries.
+Rewritten Ancient dialogue, random event text, and Timeline entries. Character selection, shops, relics, shuffling, card upgrades, card removal, opening chests, victory screens, and more have all received the Gojo treatment. You can even choose whether Gojo wears sunglasses when he goes shopping.
 
-Character selection, shops, relics, shuffling, card upgrades, card removal, opening chests, victory screens, and more have all received the Gojo treatment. You can even choose whether Gojo wears sunglasses when he goes shopping.
+If your everyday cards feel a little too flashy, you can turn down Everyday Card VFX without affecting the big moves. You can also customize the trigger conditions for Black Flash and finishers.
 
-A whole bunch of customization options, including adjustable trigger conditions for Black Flash and finishing animations.
+In co-op, the host decides whether to enable custom cards and whether teammates can see finishing animations. Everyone needs to have the same version of the mod installed to receive custom cards. With custom cards disabled, you can play with friends who don't have the mod at all.
 
-In multiplayer, the host decides whether custom cards are enabled. Everyone needs to have the same version of the mod installed for custom cards to be distributed (there’s only one version anyway lol). The skeletal animations look a little goofy right now, but if there’s a next version, I’ll polish them up.
+Compatible with 《尖塔：琐事》 and Skin Changer.
 
 ---
 
-Approximately 8 billion tokens were consumed in the making of this mod.
+Approximately 11 billion tokens consumed (estimated from total usage during development).
 
-GPT — Image generation, debugging, and implementation. 4.2 billion tokens.\
-Claude — Visual effects and artwork. 3.55 billion tokens.\
-Gemini — Creative ideas, writing, and optimization. 250 million tokens.\
+GPT — Image generation, debugging, and implementation. 6.5 billion tokens.\
+Claude — Visual effects and artwork. 4.2 billion tokens.\
+Gemini — Creative ideas, writing, and optimization. 300 million tokens.\
 Tsibec — Cracking the whip. n bowls of rice.
 
-(GPT was originally in charge of the visual effects and artwork, but Opus 5.6 came along with double the usage limits and better artistic taste, so I decided to have everything 6.3 Astra had made redone from scratch. A good chunk of GPT’s tokens went straight down the drain 😭)
-
-I’m thinking of doing Gao Haoguang for the Necrobinder next. After that, whatever I feel like, really. Maybe Sukuna for the Regent, Kakarot for our boy the Ironclad, or maybe I’ll go make mods for some other games…
+Next up is Gao Haoguang (日月同错) for the Necrobinder, followed by Kakarot (Dragon Ball) for the Ironclad and Sukuna (Jujutsu Kaisen) for the Regent. Of course, there's also a chance I'll get halfway through and wander off to make mods for some other game instead (ಡωಡ)
 
 ---
 
@@ -117,6 +137,6 @@ Settings live behind the Six Eyes icon next to "Settings". Uninstalling mid-run 
 
 ## 素材来源 · Credits
 
-本作为非官方、非商业同人模组。五条悟的日语语音由中村悠一配音，取自《Jujutsu Kaisen Cursed Clash》，部分片段经过剪辑和音量调整。《咒术回战》相关角色、名称及原始录音的权利归各自权利人所有。本模组未获官方背书。权利人如需移除或替换相关素材，请联系模组作者。
+本作为非官方、非商业同人模组。五条悟的日语语音由中村悠一配音，取自《Jujutsu Kaisen Cursed Clash》，部分片段经过剪辑和音量调整。战斗曲包括《AIZO》《雨爱》《关羽之歌》及其改编版本，斩杀配乐节选自《IT BOY》。《咒术回战》相关角色、名称及原始录音、各曲目及改编录音的权利归各自权利人所有。本模组未获官方背书。权利人如需移除或替换相关素材，请联系模组作者。
 
-This is an unofficial, non-commercial fan mod. Satoru Gojo’s Japanese voice lines, performed by Yuichi Nakamura, come from Jujutsu Kaisen Cursed Clash. Some clips have been edited and their volume adjusted. All rights to the Jujutsu Kaisen characters, names, and original recordings belong to their respective owners. This mod has no official endorsement. Rights holders can contact the mod author to request removal or replacement of any material.
+This is an unofficial, non-commercial fan mod. Satoru Gojo’s Japanese voice lines, performed by Yuichi Nakamura, come from Jujutsu Kaisen Cursed Clash. Some clips have been edited and their volume adjusted. Battle tracks include AIZO, Rainie Love (雨爱), 关羽之歌 and alternate versions. The finisher features an excerpt from IT BOY. All rights to the characters, names, songs, arrangements and recordings belong to their respective owners. This mod has no official endorsement. Rights holders can contact the mod author to request removal or replacement of any material.
