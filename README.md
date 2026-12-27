@@ -18,10 +18,19 @@ Before installing manually, [check the download version](https://github.com/Tsib
 同时装了「皮肤切换器」（Skin Changer）的话，默认可能会看到原版机器人。在切换器里把故障机器人的皮肤选为五条悟（GojoSkin），也可以停用切换器。\
 If you also have Skin Changer installed, you may see the original Defect by default. In Skin Changer, select GojoSkin for the Defect, or disable Skin Changer.
 
-![终局斩杀](finisher.webp)
+![终局斩杀《差一点》 · Six Eyes](finisher.webp)
 
-| ![选人](select.webp) | ![茈](hollow-purple.webp) | ![黑闪](black-flash.webp) |
+| ![五球同场 · Five Orbs](five-orbs.webp) | ![虚式茈 · Hollow Purple](hollow-purple.webp) | ![黑闪 · Black Flash](black-flash.webp) |
 | --- | --- | --- |
+
+<details>
+<summary>更多实机截图 · More screenshots</summary>
+
+| ![无量空处 · Unlimited Void](unlimited-void.webp) | ![偏差认知 · Biased Cognition](biased-cognition.webp) | ![联机音响争夺 · DJ Battle](dj-battle.webp) |
+| --- | --- | --- |
+| ![穿墙斩杀 · Finisher](tower.webp) | ![墨镜商店 · Shop](shop.webp) | ![音乐设置 · Music](music.webp) |
+
+</details>
 
 English version below ↓
 
