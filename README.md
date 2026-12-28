@@ -1,19 +1,17 @@
 # 五条悟替换鸡煲 | Satoru Gojo — The Strongest | 全卡牌特效
 
-皮肤 1.0.2 支持正式版 v0.111.1 和测试版 v0.115.0，两版用同一个包。\
-The same Gojo 1.0.2 download works on the main branch (v0.111.1) and the beta (v0.115.0).
+皮肤 1.0.3 支持正式版 v0.111.1 和测试版 v0.115.0，两版用同一个包。\
+The same Gojo 1.0.3 download works on the main branch (v0.111.1) and the beta (v0.115.0).
 
 ## [▶ Steam 创意工坊订阅 / Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862780599)
 
-**如果从工坊下到的还是 1.0.0，那版只支持测试版。** 玩正式版可以等工坊更新，也可以手动装 1.0.2。\
-**If the Workshop still gives you 1.0.0, that version only works on the beta.** On the main branch, you can wait for the Workshop update or install 1.0.2 manually.
-
-订阅和下载压缩包二选一，别都装。 Use one or the other, not both.
+1.0.3 改进了问号换房时的特效预热。若 RitsuLib 内嵌设置未能载入，点击提示旁的六眼即可打开独立设置。\
+Version 1.0.3 pauses effect preloading during room transitions. If the embedded RitsuLib settings fail to load, select the Six Eyes icon beside the message to open the standalone settings.
 
 ## [⬇ 下载 GojoSkin.zip](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/latest/download/GojoSkin.zip)
 
-手动安装前，先到[下载页](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/latest)看一眼版本号。已经订阅的，确认是 1.0.2 再取消订阅。\
-Before installing manually, [check the download version](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/latest). If you’re subscribed, make sure it says 1.0.2 before you unsubscribe.
+工坊更新可能因审核延迟。请选择工坊订阅或手动安装，避免同时加载两份。改用手动安装前，请先下载压缩包，再取消订阅。\
+Workshop updates may take time to clear review. Choose either a Workshop subscription or a manual installation. If you switch to a manual install, download the ZIP first, then unsubscribe.
 
 同时装了「皮肤切换器」（Skin Changer）的话，默认可能会看到原版机器人。在切换器里把故障机器人的皮肤选为五条悟（GojoSkin），也可以停用切换器。\
 If you also have Skin Changer installed, you may see the original Defect by default. In Skin Changer, select GojoSkin for the Defect, or disable Skin Changer.
