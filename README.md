@@ -1,12 +1,12 @@
 # 五条悟替换鸡煲 | Satoru Gojo — The Strongest | 全卡牌特效
 
-皮肤 1.0.3 支持正式版 v0.111.1 和测试版 v0.115.0，两版用同一个包。\
-The same Gojo 1.0.3 download works on the main branch (v0.111.1) and the beta (v0.115.0).
+皮肤 1.0.4 支持正式版 v0.111.1 和测试版 v0.115.0，两版用同一个包。\
+The same Gojo 1.0.4 download works on the main branch (v0.111.1) and the beta (v0.115.0).
 
 ## [▶ Steam 创意工坊订阅 / Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862780599)
 
-1.0.3 改进了问号换房时的特效预热。若 RitsuLib 内嵌设置未能载入，点击提示旁的六眼即可打开独立设置。\
-Version 1.0.3 pauses effect preloading during room transitions. If the embedded RitsuLib settings fail to load, select the Six Eyes icon beside the message to open the standalone settings.
+1.0.4 修复了与「皮肤切换器」同装时的头像显示问题，选人页的角色名和简介也会随皮肤切换。恢复攻击牌、技能牌和能力牌各自的原版边框，调整《超能光束》和《趁势打击》的构图及特效位置。\
+Version 1.0.4 fixes character icons when using Skin Changer. The character name and description now follow the selected skin. It also restores the original Attack, Skill, and Power frames and adjusts the art and effects for Hyperbeam and Momentum Strike.
 
 ## [⬇ 下载 GojoSkin.zip](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/latest/download/GojoSkin.zip)
 
