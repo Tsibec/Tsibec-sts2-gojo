@@ -1,0 +1,35 @@
+name: Rebuild player ZIP
+on:
+  workflow_dispatch:
+    inputs:
+      base:
+        required: true
+        type: string
+      target:
+        required: true
+        type: string
+      digest:
+        required: true
+        type: string
+      patch:
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency: delta-release
+jobs:
+  rebuild:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Verify and attach to draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ inputs.base }}
+          TARGET: ${{ inputs.target }}
+          DIGEST: ${{ inputs.digest }}
+          PATCH: ${{ inputs.patch }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/contents/.github/delta.py?ref=$GITHUB_SHA" -H "Accept: application/vnd.github.raw+json" > delta.py
+          python3 delta.py --restore
