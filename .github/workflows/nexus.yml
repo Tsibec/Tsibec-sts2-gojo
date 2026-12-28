@@ -1,0 +1,53 @@
+name: Sync stable release to Nexus Mods
+on:
+  release:
+    types: [published]
+permissions:
+  contents: read
+concurrency: nexus-release
+jobs:
+  publish:
+    if: >-
+      github.repository == 'Tsibec/Tsibec-sts2-gojo' &&
+      !github.event.release.prerelease && !github.event.release.draft &&
+      vars.NEXUS_ENABLED == 'true' && vars.NEXUS_FILE_ID && vars.NEXUS_MOD_ID
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Download and verify the published player package
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 1
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern GojoSkin.zip
+          python3 - <<'PY'
+          import hashlib, json, os, re, zipfile
+          with open(os.environ["GITHUB_EVENT_PATH"]) as f:
+              release = json.load(f)["release"]
+          version = release["tag_name"][1:]
+          body = release["body"] or ""
+          with open("GojoSkin.zip", "rb") as f:
+              digest = hashlib.file_digest(f, "sha256").hexdigest()
+          if digest not in re.findall(r'(?i)SHA-256\s+`?([a-f0-9]{64})\b', body):
+              raise ValueError("Missing or incorrect release checksum")
+          with zipfile.ZipFile("GojoSkin.zip") as z:
+              manifest = json.loads(z.read("GojoSkin/GojoSkin.json"))
+              if manifest["id"] != "GojoSkin" or manifest["version"] != version:
+                  raise ValueError("Release and manifest disagree")
+          notes = "\n".join(line for line in body.splitlines() if line.startswith("- "))
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              print("version=" + version, file=out)
+              print("notes<<END_NOTES\n" + notes + "\nEND_NOTES", file=out)
+          PY
+        id: package
+      - uses: Nexus-Mods/upload-action@63b8e77630af2d367f4c5bb27a5f5f926485d427
+        with:
+          api_key: ${{ secrets.NEXUSMODS_API_KEY }}
+          file_id: ${{ vars.NEXUS_FILE_ID }}
+          mod_id: ${{ vars.NEXUS_MOD_ID }}
+          filename: GojoSkin.zip
+          version: ${{ steps.package.outputs.version }}
+          changelog: ${{ steps.package.outputs.notes }}
+          update_mod_version: 'true'
+          archive_existing_version: 'true'
