@@ -1,19 +1,17 @@
 # 五条悟替换鸡煲 | Satoru Gojo — The Strongest | 全卡牌特效
 
-皮肤 1.0.6 支持正式版 v0.111.1 和测试版 v0.115.0，两版用同一个包。\
-The same Gojo 1.0.6 download works on the main branch (v0.111.1) and the beta (v0.115.0).
+皮肤 1.0.7 支持正式版 v0.111.1 和测试版 v0.115.0，两版用同一个包。\
+The same Gojo 1.0.7 download works on the main branch (v0.111.1) and the beta (v0.115.0).
 
 ## [▶ Steam 创意工坊订阅 / Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862780599)
 
-**[1.0.6 更新说明 / Release notes](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/tag/v1.0.6)**
+**[1.0.7 更新说明 / Release notes](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/tag/v1.0.7)**
 
-- 六眼设置 → 画面：新增「新卡奖励特效」开关，可以单独关掉选奖励牌时的动态特效。
-- 原「卡牌悬停光效」改为「手牌悬停与出牌预演」，同时控制鼠标悬停和拿起手牌的特效，不影响打出时的「出牌特效」。之前关掉过悬停光效的玩家，更新后这两项新开关都会保持关闭。
-- 优化精英战进场加载：把终局斩杀的预加载延后到进场转场结束后再进行，减轻进场瞬间的加载压力。
+- 在「六眼设置 → 音乐 → 斩杀选曲」可以试听和选择内置歌曲或本地音乐。每首歌的斩杀起点单独保存，不影响战斗歌单。默认使用原配乐，找不到所选歌曲时也会播放原配乐。
+- 队伍中没有故障机器人时，暂停本局内五条悟特效的后台预热，减少其他角色出牌时的卡顿。
 
-- Six Eyes Settings → Visuals: Added a "Card Reward VFX" toggle to turn off animations on card reward choices separately.
-- Renamed "Card Hover VFX" to "Hand Hover & Preview". It controls effects when hovering over or lifting a card in hand, while "Card Play VFX" remains separate for played cards. If you previously had Card Hover VFX off, both toggles will stay off after updating.
-- Optimized elite fight loading by deferring finisher preloading until the entry transition finishes, reducing the load spike on entry.
+- Go to Six Eyes Settings → Music → Finisher track to preview and choose a built-in track or your own music. Each track has its own finisher start time, separate from the battle playlist. The original score plays by default and whenever your chosen track is missing.
+- If no one in the party is playing the Defect, the mod pauses background preloading of Gojo’s effects during the run to reduce stutter when other characters play cards.
 
 ## [⬇ 下载 GojoSkin.zip](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/latest/download/GojoSkin.zip)
 
