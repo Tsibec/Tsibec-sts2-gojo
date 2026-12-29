@@ -1,17 +1,17 @@
 # 五条悟替换鸡煲 | Satoru Gojo — The Strongest | 全卡牌特效
 
-皮肤 1.0.7 支持正式版 v0.111.1 和测试版 v0.115.0，两版用同一个包。\
-The same Gojo 1.0.7 download works on the main branch (v0.111.1) and the beta (v0.115.0).
+皮肤 1.0.8 支持正式版 v0.111.1 和测试版 v0.115.0，两版用同一个包。\
+The same Gojo 1.0.8 download works on the main branch (v0.111.1) and the beta (v0.115.0).
 
 ## [▶ Steam 创意工坊订阅 / Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862780599)
 
-**[1.0.7 更新说明 / Release notes](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/tag/v1.0.7)**
+**[1.0.8 更新说明 / Release notes](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/tag/v1.0.8)**
 
-- 在「六眼设置 → 音乐 → 斩杀选曲」可以试听和选择内置歌曲或本地音乐。每首歌的斩杀起点单独保存，不影响战斗歌单。默认使用原配乐，找不到所选歌曲时也会播放原配乐。
-- 队伍中没有故障机器人时，暂停本局内五条悟特效的后台预热，减少其他角色出牌时的卡顿。
+- 修复切回原版故障机器人后，仍残留五条悟卡图、图标和战斗特效的问题。
+- 修复原版皮肤单人开局仍额外获得《茈》和《领域展开》的问题。已有存档不受影响。
 
-- Go to Six Eyes Settings → Music → Finisher track to preview and choose a built-in track or your own music. Each track has its own finisher start time, separate from the battle playlist. The original score plays by default and whenever your chosen track is missing.
-- If no one in the party is playing the Defect, the mod pauses background preloading of Gojo’s effects during the run to reduce stutter when other characters play cards.
+- Fixed an issue where Gojo’s card art, icons, and combat effects remained after switching back to the default Defect skin in Skin Changer.
+- New solo runs with the default Defect skin no longer start with Hollow Purple and Domain Expansion. Existing decks are unchanged.
 
 ## [⬇ 下载 GojoSkin.zip](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/latest/download/GojoSkin.zip)
 
