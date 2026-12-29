@@ -7,13 +7,13 @@ The same Gojo 1.0.6 download works on the main branch (v0.111.1) and the beta (v
 
 **[1.0.6 更新说明 / Release notes](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/tag/v1.0.6)**
 
-- 六眼设置 → 画面：新增「新卡奖励特效」开关。关闭后，奖励选牌时的候选卡牌不再播放动画，仍可正常查看和选取。
-- 「手牌悬停与出牌预演」同时控制鼠标悬停和拿起手牌时的特效，关闭后仍可保留打出时的演出。两项可以分开设置。旧版已关闭悬停光效的玩家，升级后两项都保持关闭。
-- 优化精英战进场加载。终局斩杀场景会等到转场结束、可以出牌时再准备，减少同时加载的资源。暂未复现玩家反馈的进场闪退，仍需观察。
+- 六眼设置 → 画面：新增「新卡奖励特效」开关，可以单独关掉选奖励牌时的动态特效。
+- 原「卡牌悬停光效」改为「手牌悬停与出牌预演」，同时控制鼠标悬停和拿起手牌的特效，不影响打出时的「出牌特效」。之前关掉过悬停光效的玩家，更新后这两项新开关都会保持关闭。
+- 优化精英战进场加载：把终局斩杀的预加载延后到进场转场结束后再进行，减轻进场瞬间的加载压力。
 
-- Open Gojo’s Six Eyes settings → Visuals and turn off Card Reward VFX to stop reward cards from animating. You can still inspect and pick them as usual.
-- Hand Hover & Preview controls effects when you hover over or lift a card. You can keep Card Play VFX on. The two preview settings are independent. If you had Card Hover VFX off, both stay off after updating.
-- Elite fights now wait until the transition ends and you can play cards before preparing the finisher scene. This reduces simultaneous loading. I couldn’t reproduce the reported crashes on entry, so I can’t confirm they’re resolved.
+- Six Eyes Settings → Visuals: Added a "Card Reward VFX" toggle to turn off animations on card reward choices separately.
+- Renamed "Card Hover VFX" to "Hand Hover & Preview". It controls effects when hovering over or lifting a card in hand, while "Card Play VFX" remains separate for played cards. If you previously had Card Hover VFX off, both toggles will stay off after updating.
+- Optimized elite fight loading by deferring finisher preloading until the entry transition finishes, reducing the load spike on entry.
 
 ## [⬇ 下载 GojoSkin.zip](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/latest/download/GojoSkin.zip)
 
