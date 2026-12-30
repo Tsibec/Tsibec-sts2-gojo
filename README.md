@@ -1,17 +1,26 @@
 # 五条悟替换鸡煲 | Satoru Gojo — The Strongest | 全卡牌特效
 
-皮肤 1.0.8 支持正式版 v0.111.1 和测试版 v0.115.0，两版用同一个包。\
-The same Gojo 1.0.8 download works on the main branch (v0.111.1) and the beta (v0.115.0).
+皮肤 1.0.9 支持正式版 v0.111.1 和测试版 v0.115.0，两版用同一个包。\
+The same Gojo 1.0.9 download works on the main branch (v0.111.1) and the beta (v0.115.0).
 
 ## [▶ Steam 创意工坊订阅 / Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862780599)
 
-**[1.0.8 更新说明 / Release notes](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/tag/v1.0.8)**
+**[1.0.9 更新说明 / Release notes / Notas de la actualización](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/tag/v1.0.9)**
 
-- 修复切回原版故障机器人后，仍残留五条悟卡图、图标和战斗特效的问题。
-- 修复原版皮肤单人开局仍额外获得《茈》和《领域展开》的问题。已有存档不受影响。
+1.0.9 本次更新
+- 新增西班牙西语和拉美西语支持，随游戏语言自动切换。日语配音不变。
+- 修正了部分卡牌、遗物和怪物招式的名称，与原版游戏保持一致。也调整了五条悟的开场台词，免得怪物还没出手，他就说自己已经挡下了攻击。
+- 补充说明了《茈》每对冰霜球和闪电球的伤害算法，以及《领域展开》对队友的影响。两张牌的实际效果不变。
 
-- Fixed an issue where Gojo’s card art, icons, and combat effects remained after switching back to the default Defect skin in Skin Changer.
-- New solo runs with the default Defect skin no longer start with Hollow Purple and Domain Expansion. Existing decks are unchanged.
+1.0.9 Update
+- Added support for Spanish (Spain) and Spanish (Latin America). The mod automatically follows your game language. Japanese voices are unchanged.
+- Corrected some card, relic, and enemy move names to match the base game. Gojo’s opening lines also got a tweak so he no longer claims to have blocked an attack before the enemy even moves.
+- Clarified how Hollow Purple calculates damage for each pair of Frost and Lightning Orbs and how Domain Expansion affects teammates. Neither card’s effect has changed.
+
+Actualización 1.0.9
+- El mod ya está disponible en español de España y de Latinoamérica. Se adapta automáticamente al idioma del juego. Las voces siguen en japonés.
+- Se corrigieron algunos nombres de cartas, reliquias y ataques enemigos para que coincidan con los del juego base. También se ajustaron las frases de Gojo al inicio del combate para que no diga que ya bloqueó un ataque antes de que el enemigo siquiera se mueva.
+- Se aclaró cómo se calcula el daño de Púrpura por cada par de orbes que se fusionan y cómo afecta Expansión de dominio a los aliados. Los efectos de ambas cartas siguen igual.
 
 ## [⬇ 下载 GojoSkin.zip](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/latest/download/GojoSkin.zip)
 
