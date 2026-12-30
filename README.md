@@ -5,7 +5,7 @@ The same Gojo 1.0.10 download works on the main branch (v0.111.1) and the beta (
 
 ## [▶ Steam 创意工坊订阅 / Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862780599)
 
-**[1.0.10 更新说明 / Release notes / Notas de la actualización](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/tag/v1.0.10)**
+**[1.0.10 更新说明 / Release notes](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/tag/v1.0.10)**
 
 1.0.10 本次更新
 - 修复了《散射炮》超过 10 发后，前几发弹痕消失的问题。瞬间模式下，长连射会分批播放，减少等待。
@@ -16,11 +16,6 @@ The same Gojo 1.0.10 download works on the main branch (v0.111.1) and the beta (
 - Fixed an issue where earlier shot trails disappeared after Flak Cannon fired more than 10 shots. In Instant mode, long volleys now play in batches to reduce the wait.
 - Helix Drill keeps earlier rings beyond 8 hits. Once Shatter reaches 13 cracks, each orb you evoke adds a branch in that orb’s color.
 - When you play cards in quick succession, these three cards keep their trails, rings or cracks on screen so the remaining hits and finishing effects can play out. Damage and combat rules are unchanged.
-
-Actualización 1.0.10
-- Se corrigió un problema por el que las primeras estelas desaparecían tras más de 10 disparos de Cañon antiaéreo / Artillería antiaérea. En el modo instantáneo, las ráfagas largas se muestran por tandas para reducir la espera.
-- Taladro helicoidal / Broca helicoidal conserva los anillos anteriores después de 8 golpes. Cuando Destrucción / Quebrantar alcanza las 13 grietas, cada orbe que evocas añade una ramificación de su color.
-- Al jugar cartas seguidas, estas tres mantienen sus estelas, anillos o grietas en pantalla para que se vean los golpes pendientes y el final de la animación. El daño y las reglas de combate no cambian.
 
 ## [⬇ 下载 GojoSkin.zip](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/latest/download/GojoSkin.zip)
 
