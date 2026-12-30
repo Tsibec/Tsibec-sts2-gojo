@@ -1,26 +1,26 @@
 # 五条悟替换鸡煲 | Satoru Gojo — The Strongest | 全卡牌特效
 
-皮肤 1.0.9 支持正式版 v0.111.1 和测试版 v0.115.0，两版用同一个包。\
-The same Gojo 1.0.9 download works on the main branch (v0.111.1) and the beta (v0.115.0).
+皮肤 1.0.10 支持正式版 v0.111.1 和测试版 v0.115.0，两版用同一个包。\
+The same Gojo 1.0.10 download works on the main branch (v0.111.1) and the beta (v0.115.0).
 
 ## [▶ Steam 创意工坊订阅 / Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862780599)
 
-**[1.0.9 更新说明 / Release notes / Notas de la actualización](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/tag/v1.0.9)**
+**[1.0.10 更新说明 / Release notes / Notas de la actualización](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/tag/v1.0.10)**
 
-1.0.9 本次更新
-- 新增西班牙西语和拉美西语支持，随游戏语言自动切换。日语配音不变。
-- 修正了部分卡牌、遗物和怪物招式的名称，与原版游戏保持一致。也调整了五条悟的开场台词，免得怪物还没出手，他就说自己已经挡下了攻击。
-- 补充说明了《茈》每对冰霜球和闪电球的伤害算法，以及《领域展开》对队友的影响。两张牌的实际效果不变。
+1.0.10 本次更新
+- 修复了《散射炮》超过 10 发后，前几发弹痕消失的问题。瞬间模式下，长连射会分批播放，减少等待。
+- 《螺旋钻击》超过 8 拳后，之前的钻环也会保留。《打碎》裂痕达到 13 道后，每次激发球都会在原有裂痕上分出一道与球同色的细裂痕。
+- 快速连续出牌时，这三张牌会保留局部特效，让剩余的命中和收尾继续播放。伤害和结算规则不变。
 
-1.0.9 Update
-- Added support for Spanish (Spain) and Spanish (Latin America). The mod automatically follows your game language. Japanese voices are unchanged.
-- Corrected some card, relic, and enemy move names to match the base game. Gojo’s opening lines also got a tweak so he no longer claims to have blocked an attack before the enemy even moves.
-- Clarified how Hollow Purple calculates damage for each pair of Frost and Lightning Orbs and how Domain Expansion affects teammates. Neither card’s effect has changed.
+1.0.10 Update
+- Fixed an issue where earlier shot trails disappeared after Flak Cannon fired more than 10 shots. In Instant mode, long volleys now play in batches to reduce the wait.
+- Helix Drill keeps earlier rings beyond 8 hits. Once Shatter reaches 13 cracks, each orb you evoke adds a branch in that orb’s color.
+- When you play cards in quick succession, these three cards keep their trails, rings or cracks on screen so the remaining hits and finishing effects can play out. Damage and combat rules are unchanged.
 
-Actualización 1.0.9
-- El mod ya está disponible en español de España y de Latinoamérica. Se adapta automáticamente al idioma del juego. Las voces siguen en japonés.
-- Se corrigieron algunos nombres de cartas, reliquias y ataques enemigos para que coincidan con los del juego base. También se ajustaron las frases de Gojo al inicio del combate para que no diga que ya bloqueó un ataque antes de que el enemigo siquiera se mueva.
-- Se aclaró cómo se calcula el daño de Púrpura por cada par de orbes que se fusionan y cómo afecta Expansión de dominio a los aliados. Los efectos de ambas cartas siguen igual.
+Actualización 1.0.10
+- Se corrigió un problema por el que las primeras estelas desaparecían tras más de 10 disparos de Cañon antiaéreo / Artillería antiaérea. En el modo instantáneo, las ráfagas largas se muestran por tandas para reducir la espera.
+- Taladro helicoidal / Broca helicoidal conserva los anillos anteriores después de 8 golpes. Cuando Destrucción / Quebrantar alcanza las 13 grietas, cada orbe que evocas añade una ramificación de su color.
+- Al jugar cartas seguidas, estas tres mantienen sus estelas, anillos o grietas en pantalla para que se vean los golpes pendientes y el final de la animación. El daño y las reglas de combate no cambian.
 
 ## [⬇ 下载 GojoSkin.zip](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/latest/download/GojoSkin.zip)
 
