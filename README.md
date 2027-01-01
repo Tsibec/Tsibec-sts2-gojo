@@ -5,6 +5,8 @@ The same Gojo 1.0.10 download works on the main branch (v0.111.1) and the beta (
 
 ## [▶ Steam 创意工坊订阅 / Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862780599)
 
+## [▶ Nexus Mods 下载 / Download on Nexus Mods](https://www.nexusmods.com/slaythespire2/mods/1742)
+
 **[1.0.10 更新说明 / Release notes](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/tag/v1.0.10)**
 
 1.0.10 本次更新
@@ -19,8 +21,8 @@ The same Gojo 1.0.10 download works on the main branch (v0.111.1) and the beta (
 
 ## [⬇ 下载 GojoSkin.zip](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/latest/download/GojoSkin.zip)
 
-工坊更新可能因审核延迟。请选择工坊订阅或手动安装，避免同时加载两份。改用手动安装前，请先下载压缩包，再取消订阅。\
-Workshop updates may take time to clear review. Choose either a Workshop subscription or a manual installation. If you switch to a manual install, download the ZIP first, then unsubscribe.
+请选择工坊订阅或手动安装，避免同时加载两份。改用手动安装前，请先下载压缩包，再取消订阅。\
+Choose either a Workshop subscription or a manual installation. If you switch to a manual install, download the ZIP first, then unsubscribe.
 
 同时装了「皮肤切换器」（Skin Changer）的话，默认可能会看到原版机器人。在切换器里把故障机器人的皮肤选为五条悟（GojoSkin），也可以停用切换器。\
 If you also have Skin Changer installed, you may see the original Defect by default. In Skin Changer, select GojoSkin for the Defect, or disable Skin Changer.
@@ -123,7 +125,7 @@ If your everyday cards feel a little too flashy, you can turn down Everyday Card
 
 In co-op, the host decides whether to enable custom cards and whether teammates can see finishing animations. Everyone needs to have the same version of the mod installed to receive custom cards. With custom cards disabled, you can play with friends who don't have the mod at all.
 
-Compatible with 《尖塔：琐事》 and Skin Changer.
+Compatible with STS2 Things and Skin Changer.
 
 ---
 
