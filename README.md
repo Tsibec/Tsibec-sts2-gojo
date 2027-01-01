@@ -1,23 +1,21 @@
 # 五条悟替换鸡煲 | Satoru Gojo — The Strongest | 全卡牌特效
 
-皮肤 1.0.10 支持正式版 v0.111.1 和测试版 v0.115.0，两版用同一个包。\
-The same Gojo 1.0.10 download works on the main branch (v0.111.1) and the beta (v0.115.0).
+皮肤 1.0.11 支持正式版 v0.111.1 和测试版 v0.115.0，两版用同一个包。\
+The same Gojo 1.0.11 download works on the main branch (v0.111.1) and the beta (v0.115.0).
 
 ## [▶ Steam 创意工坊订阅 / Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862780599)
 
 ## [▶ Nexus Mods 下载 / Download on Nexus Mods](https://www.nexusmods.com/slaythespire2/mods/1742)
 
-**[1.0.10 更新说明 / Release notes](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/tag/v1.0.10)**
+**[1.0.11 更新说明 / Release notes](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/tag/v1.0.11)**
 
-1.0.10 本次更新
-- 修复了《散射炮》超过 10 发后，前几发弹痕消失的问题。瞬间模式下，长连射会分批播放，减少等待。
-- 《螺旋钻击》超过 8 拳后，之前的钻环也会保留。《打碎》裂痕达到 13 道后，每次激发球都会在原有裂痕上分出一道与球同色的细裂痕。
-- 快速连续出牌时，这三张牌会保留局部特效，让剩余的命中和收尾继续播放。伤害和结算规则不变。
+1.0.11 本次更新
+- 修复了与《尖塔：琐事》3.4.1 联机时的一个问题。此前若只有部分玩家安装 GojoSkin，怪癖草蜢偷牌后可能导致联机不同步。
+- 大多数联机房间仍允许只有部分玩家安装 GojoSkin。遇到极少数可能导致不同步的模组组合时，游戏会在进房时要求全员安装同一版本。
 
-1.0.10 Update
-- Fixed an issue where earlier shot trails disappeared after Flak Cannon fired more than 10 shots. In Instant mode, long volleys now play in batches to reduce the wait.
-- Helix Drill keeps earlier rings beyond 8 hits. Once Shatter reaches 13 cracks, each orb you evoke adds a branch in that orb’s color.
-- When you play cards in quick succession, these three cards keep their trails, rings or cracks on screen so the remaining hits and finishing effects can play out. Damage and combat rules are unchanged.
+1.0.11 Update
+- Fixed a co-op desync with STS2_Things 3.4.1 that could occur when only some players had GojoSkin installed and the Quirky Hopper stole a card.
+- In most lobbies, you can still use GojoSkin even if your teammates don't have it. With rare mod combinations that could desync, everyone must have the same version of GojoSkin when joining the lobby.
 
 ## [⬇ 下载 GojoSkin.zip](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/latest/download/GojoSkin.zip)
 
@@ -72,7 +70,7 @@ English version below ↓
 
 觉得常用牌太闪的话可以调低「常用牌特效」，大招照旧。黑闪和斩杀的触发条件也可以自己调。
 
-联机由房主决定是否开启自制卡、是否让队友看到斩杀动画。全员安装同版本 Mod 才会发放自制卡。不开自制卡的话，其他人没装也能一起玩。
+联机由房主决定是否开启自制卡、是否让队友看到斩杀动画。全员安装同版本 Mod 才会发放自制卡。关闭自制卡后，大多数情况下可以和没装 GojoSkin 的朋友一起玩。极少数模组组合需要全员安装同一版本的 GojoSkin。
 
 已适配《尖塔：琐事》《皮肤切换器》。
 
@@ -123,7 +121,7 @@ Rewritten Ancient dialogue, random event text, and Timeline entries. Character s
 
 If your everyday cards feel a little too flashy, you can turn down Everyday Card VFX without affecting the big moves. You can also customize the trigger conditions for Black Flash and finishers.
 
-In co-op, the host decides whether to enable custom cards and whether teammates can see finishing animations. Everyone needs to have the same version of the mod installed to receive custom cards. With custom cards disabled, you can play with friends who don't have the mod at all.
+In co-op, the host decides whether to enable custom cards and whether teammates can see finishing animations. Everyone needs to have the same version of the mod installed to receive custom cards. With custom cards disabled, you can usually play with friends who don't have GojoSkin. A few rare mod combinations require everyone to have the same version of GojoSkin installed.
 
 Compatible with STS2 Things and Skin Changer.
 
