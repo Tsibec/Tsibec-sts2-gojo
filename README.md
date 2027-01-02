@@ -1,21 +1,21 @@
 # 五条悟替换鸡煲 | Satoru Gojo — The Strongest | 全卡牌特效
 
-皮肤 1.0.11 支持正式版 v0.111.1 和测试版 v0.115.0，两版用同一个包。\
-The same Gojo 1.0.11 download works on the main branch (v0.111.1) and the beta (v0.115.0).
+皮肤 1.0.12 支持正式版 v0.111.1 和测试版 v0.115.0，两版用同一个包。\
+The same Gojo 1.0.12 download works on the main branch (v0.111.1) and the beta (v0.115.0).
 
 ## [▶ Steam 创意工坊订阅 / Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862780599)
 
 ## [▶ Nexus Mods 下载 / Download on Nexus Mods](https://www.nexusmods.com/slaythespire2/mods/1742)
 
-**[1.0.11 更新说明 / Release notes](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/tag/v1.0.11)**
+**[1.0.12 更新说明 / Release notes](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/tag/v1.0.12)**
 
-1.0.11 本次更新
-- 修复了与《尖塔：琐事》3.4.1 联机时的一个问题。此前若只有部分玩家安装 GojoSkin，怪癖草蜢偷牌后可能导致联机不同步。
-- 大多数联机房间仍允许只有部分玩家安装 GojoSkin。遇到极少数可能导致不同步的模组组合时，游戏会在进房时要求全员安装同一版本。
+1.0.12 本次更新
+- 新增俄语文本。在游戏菜单里选择俄语，五条悟的设置、台词气泡、事件和专属卡牌说明都会自动切换。日语配音不变。
+- 想让五条悟支持更多语言？欢迎在创意工坊留言！
 
-1.0.11 Update
-- Fixed a co-op desync with STS2_Things 3.4.1 that could occur when only some players had GojoSkin installed and the Quirky Hopper stole a card.
-- In most lobbies, you can still use GojoSkin even if your teammates don't have it. With rare mod combinations that could desync, everyone must have the same version of GojoSkin when joining the lobby.
+1.0.12 Update
+- Added Russian language support. Gojo’s settings, speech bubbles, events, and custom card descriptions now follow the game’s language setting when you select Russian. Japanese voice acting is unchanged.
+- Want to see another language added? Leave a comment on the Steam Workshop!
 
 ## [⬇ 下载 GojoSkin.zip](https://github.com/Tsibec/Tsibec-sts2-gojo/releases/latest/download/GojoSkin.zip)
 
